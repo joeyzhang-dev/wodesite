@@ -222,14 +222,6 @@ body {
     position: relative;
 }
 
-a.stat-item {
-    display: block;
-    color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 0.16em;
-    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
-}
-
 .stat-item:hover {
     opacity: 1;
     letter-spacing: 0.05em;
@@ -816,10 +808,6 @@ h1 {
 
     .book-item, .goal-item, .stat-item {
         font-size: clamp(12px, 1.25vw, 16px);
-    }
-
-    .scatter-gif {
-        top: max(25%, calc(8% + 170px));
     }
 }
 
